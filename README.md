@@ -2,7 +2,7 @@
 
 An analysis of transaction-level sales data for **Maven Roasters**, a fictitious coffee shop with three locations in New York City. The project looks at how sales change over time, when customers visit, and which products drive the business.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 <!-- Add a screenshot of your dashboard/report at images/dashboard.png -->
 
 ---
